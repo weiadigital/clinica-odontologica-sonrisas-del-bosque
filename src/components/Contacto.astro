@@ -1,0 +1,31 @@
+---
+interface Props {
+  nombre: string;
+  whatsapp: string;
+  direccion: string;
+  horario?: string;
+}
+
+const { nombre, whatsapp, direccion, horario } = Astro.props;
+const whatsappUrl = `https://wa.me/${whatsapp}`;
+---
+
+<section class="contacto">
+  <div class="wrap">
+    <h2>Agenda por WhatsApp</h2>
+    <p class="lead">Resuelve dudas, cotiza y agenda directamente con {nombre}.</p>
+    <a class="cta" href={whatsappUrl} target="_blank" rel="noreferrer">Enviar WhatsApp</a>
+    <div class="meta">
+      <p><strong>Dirección:</strong> {direccion}</p>
+      {horario && <p><strong>Horario:</strong> {horario}</p>}
+    </div>
+  </div>
+</section>
+
+<style>
+  .contacto { padding: 4rem 1.5rem 5rem; }
+  .wrap { max-width: 72rem; margin: 0 auto; background: #10353b; color: white; border-radius: 1.5rem; padding: 2rem; }
+  .lead { color: rgba(255,255,255,0.88); max-width: 50ch; }
+  .cta { display: inline-block; margin: 1rem 0 1.5rem; background: #17bebb; color: #082325; padding: 0.9rem 1.4rem; border-radius: 0.75rem; text-decoration: none; font-weight: 800; }
+  .meta p { margin: 0.35rem 0; color: rgba(255,255,255,0.92); }
+</style>

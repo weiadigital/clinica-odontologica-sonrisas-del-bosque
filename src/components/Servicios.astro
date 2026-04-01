@@ -1,0 +1,39 @@
+---
+interface Servicio {
+  nombre: string;
+  precio: string;
+  descripcion?: string;
+}
+
+interface Props {
+  servicios: Servicio[];
+}
+
+const { servicios } = Astro.props;
+---
+
+<section class="servicios">
+  <div class="wrap">
+    <h2>Servicios y precios</h2>
+    <div class="grid">
+      {servicios.map((servicio) => (
+        <article class="card">
+          <h3>{servicio.nombre}</h3>
+          <p class="precio">{servicio.precio}</p>
+          {servicio.descripcion && <p class="desc">{servicio.descripcion}</p>}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .servicios { padding: 4rem 1.5rem; }
+  .wrap { max-width: 72rem; margin: 0 auto; }
+  h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom: 2rem; color: #10353b; }
+  .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: #fff; border: 1px solid #d8e5e7; border-radius: 1rem; padding: 1.25rem; }
+  .card h3 { margin: 0 0 0.5rem; color: #10353b; }
+  .precio { margin: 0 0 0.5rem; font-size: 1.3rem; font-weight: 800; color: #0f8b8d; }
+  .desc { margin: 0; color: #4b666a; line-height: 1.5; }
+</style>

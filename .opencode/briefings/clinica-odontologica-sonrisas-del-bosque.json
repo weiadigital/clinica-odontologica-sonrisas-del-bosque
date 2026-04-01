@@ -1,0 +1,104 @@
+{
+  "nombre": "Clínica Odontológica Sonrisas del Bosque",
+  "tagline": "Transformamos sonrisas con tecnología de punta y atención sin dolor",
+  "subtitulo": "Clínica dental moderna especializada en estética dental y odontología integral",
+  "servicio": "Clínica dental",
+  "sector": "consultorio_dental",
+  "colonia": "Centro",
+  "alcaldia": "Nicolás Romero",
+  "ciudad": "Estado de México",
+  "direccion": "Calle de los Viveros 45, Colonia Centro, Ciudad Nicolás Romero, Estado de México, CP 54400.",
+  "cp": "54400",
+  "lat": 0,
+  "lng": 0,
+  "whatsapp": "55 8765 4321",
+  "horario": "Lunes a Viernes: 10:00 a 19:00 hrs. Sábados: 09:00 a 14:00 hrs. Domingos: Cerrado.",
+  "horario_schema": "Mo-Fr 10:00-19:00; Sa 09:00-14:00",
+  "tipo_schema": "Dentist",
+  "estrellas": 4.9,
+  "resenas": 215,
+  "diferenciador": "Somos una clínica dental moderna enfocada en brindar tratamientos sin dolor utilizando tecnología de punta. Nos especializamos en estética dental y odontología integral, creando un ambiente relajante, ético y seguro para devolverle la salud y confianza a pacientes de todas las edades.",
+  "heroImg": "/images/clinica-odontologica-sonrisas-del-bosque/hero.png",
+  "stats": [
+    {
+      "label": "Años de experiencia",
+      "value": "12 años"
+    }
+  ],
+  "servicios": [
+    {
+      "nombre": "Consulta de valoración y diagnóstico",
+      "precio": 300,
+      "descripcion": "Evaluación completa de tu salud bucal con diagnóstico personalizado y plan de tratamiento."
+    },
+    {
+      "nombre": "Limpieza dental con ultrasonido",
+      "precio": 600,
+      "descripcion": "Limpieza profunda con tecnología de ultrasonido para eliminar sarro y placa bacteriana."
+    },
+    {
+      "nombre": "Resinas estéticas (empastes)",
+      "precio": 800,
+      "descripcion": "Empastes estéticos del color del diente para tratar caries de forma discreta y natural."
+    },
+    {
+      "nombre": "Extracción simple",
+      "precio": 900,
+      "descripcion": "Extracción de piezas dentales con anestesia local y mínima molestia."
+    },
+    {
+      "nombre": "Blanqueamiento dental láser",
+      "precio": 3500,
+      "descripcion": "Blanqueamiento profesional con tecnología láser para resultados visibles en una sola sesión."
+    },
+    {
+      "nombre": "Ortodoncia (pago inicial / brackets metálicos)",
+      "precio": 4000,
+      "descripcion": "Tratamiento de ortodoncia con brackets metálicos para corregir la alineación dental."
+    }
+  ],
+  "perfil": {
+    "nombre": "Dr. Alejandro Ruiz Morales",
+    "foto": "/images/clinica-odontologica-sonrisas-del-bosque/contacto.png",
+    "bio": "12 años transformando sonrisas con tecnología de punta y enfoque en tratamientos sin dolor. Especialista en estética dental y odontología integral.",
+    "credenciales": [
+      "Cédula profesional: 8765432"
+    ]
+  },
+  "galeria": [
+    "/images/clinica-odontologica-sonrisas-del-bosque/contacto.png",
+    "/images/clinica-odontologica-sonrisas-del-bosque/equipo.png",
+    "/images/clinica-odontologica-sonrisas-del-bosque/familia.png"
+  ],
+  "faq": [
+    {
+      "pregunta": "¿Aceptan pago con tarjeta?",
+      "respuesta": "Sí, aceptamos todas las tarjetas de crédito y débito. Además, contamos con opciones de 3 y 6 meses sin intereses en tratamientos mayores a $3,000 MXN."
+    },
+    {
+      "pregunta": "¿El blanqueamiento dental causa sensibilidad?",
+      "respuesta": "Utilizamos tecnología láser de última generación y geles protectores diseñados para minimizar cualquier molestia, haciendo que el tratamiento sea prácticamente indoloro."
+    },
+    {
+      "pregunta": "¿Atienden emergencias dentales?",
+      "respuesta": "Sí, siempre reservamos espacios en nuestra agenda diaria para atender urgencias por dolor intenso, fracturas o infecciones el mismo día."
+    }
+  ],
+  "adjetivos": [
+    "moderno",
+    "tecnológico",
+    "confiable",
+    "ético",
+    "seguro",
+    "especializado"
+  ],
+  "traductor": {
+    "origen": "entrada_libre",
+    "notas": [
+      "Briefing actualizado con datos completos del cliente.",
+      "Se completaron tagline, subtitulo, descripciones de servicios y bio del perfil.",
+      "El cliente entregó URL de Google Maps, pero faltan coordenadas exactas.",
+      "Imágenes disponibles en carpeta del cliente."
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "clinica-odontologica-sonrisas-del-bosque",
+  "briefing": ".opencode/briefings/clinica-odontologica-sonrisas-del-bosque.json",
+  "compiled": "src/content/clientes/clinica-odontologica-sonrisas-del-bosque.json",
+  "runtimeData": "src/content/clientes/cliente.json",
+  "images": "public/images/clinica-odontologica-sonrisas-del-bosque/",
+  "sourceClientFolder": "C:\\Users\\PC\\Downloads\\Alonso\\Opencode\\NuevaMixtli\\Proyectos\\PNM\\DDS"
+}

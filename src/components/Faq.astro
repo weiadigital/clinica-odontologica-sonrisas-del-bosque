@@ -1,0 +1,37 @@
+---
+interface FAQItem {
+  pregunta: string;
+  respuesta: string;
+}
+
+interface Props {
+  faq: FAQItem[];
+}
+
+const { faq } = Astro.props;
+---
+
+{faq.length > 0 && (
+  <section class="faq">
+    <div class="wrap">
+      <h2>Preguntas frecuentes</h2>
+      <div class="list">
+        {faq.map((item) => (
+          <details>
+            <summary>{item.pregunta}</summary>
+            <p>{item.respuesta}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .faq { padding: 4rem 1.5rem; background: #f7fbfc; }
+  .wrap { max-width: 72rem; margin: 0 auto; }
+  .list { display: grid; gap: 1rem; }
+  details { background: white; border: 1px solid #d8e5e7; border-radius: 1rem; padding: 1rem 1.25rem; }
+  summary { cursor: pointer; font-weight: 700; color: #10353b; }
+  p { color: #4b666a; line-height: 1.6; }
+</style>

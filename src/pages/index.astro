@@ -1,0 +1,51 @@
+---
+import Hero from '../components/Hero.astro';
+import Servicios from '../components/Servicios.astro';
+import Faq from '../components/Faq.astro';
+import Perfil from '../components/Perfil.astro';
+import Galeria from '../components/Galeria.astro';
+import Contacto from '../components/Contacto.astro';
+import type { ClienteSiteData } from '../data/site';
+import cliente from '../content/clientes/cliente.json';
+
+const data = cliente as ClienteSiteData;
+const titulo = data.tagline || data.nombre;
+const subtitulo = data.subtitulo || data.diferenciador;
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{data.nombre}</title>
+    <meta name="description" content={data.diferenciador || data.servicio} />
+  </head>
+  <body>
+    <Hero
+      titulo={titulo}
+      subtitulo={subtitulo}
+      ctaTexto="Agendar por WhatsApp"
+      ctaUrl={`https://wa.me/${data.whatsapp}`}
+      imagenSrc={data.heroImg}
+    />
+
+    <Servicios servicios={data.servicios} />
+    <Perfil perfil={data.perfil} />
+    <Galeria galeria={data.galeria ?? []} />
+    <Faq faq={data.faq ?? []} />
+    <Contacto
+      nombre={data.nombre}
+      whatsapp={data.whatsapp}
+      direccion={data.direccion}
+      horario={data.horario}
+    />
+  </body>
+</html>
+
+<style is:global>
+  :root { color-scheme: light; font-family: Inter, system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; color: #10353b; }
+  img { display: block; }
+</style>

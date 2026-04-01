@@ -1,0 +1,34 @@
+---
+interface Props {
+  titulo: string;
+  subtitulo?: string;
+  ctaTexto: string;
+  ctaUrl: string;
+  imagenSrc?: string;
+}
+
+const { titulo, subtitulo, ctaTexto, ctaUrl, imagenSrc } = Astro.props;
+---
+
+<section class="hero">
+  <div class="hero__inner">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Atención por WhatsApp</p>
+      <h1>{titulo}</h1>
+      {subtitulo && <p class="hero__subtitulo">{subtitulo}</p>}
+      <a href={ctaUrl} class="hero__cta">{ctaTexto}</a>
+    </div>
+    {imagenSrc && <img class="hero__image" src={imagenSrc} alt={titulo} loading="eager" decoding="async" />}
+  </div>
+</section>
+
+<style>
+  .hero { padding: 4rem 1.5rem; background: linear-gradient(180deg, #f7fbfc 0%, #ffffff 100%); }
+  .hero__inner { max-width: 72rem; margin: 0 auto; display: grid; gap: 2rem; align-items: center; }
+  .hero__content h1 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1.05; margin: 0 0 1rem; color: #10353b; }
+  .hero__eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 700; color: #0f8b8d; }
+  .hero__subtitulo { font-size: 1.05rem; line-height: 1.6; color: #31575c; max-width: 48ch; }
+  .hero__cta { display: inline-block; margin-top: 1rem; background: #0f8b8d; color: white; padding: 0.9rem 1.4rem; border-radius: 0.75rem; text-decoration: none; font-weight: 700; }
+  .hero__image { width: 100%; border-radius: 1.5rem; object-fit: cover; max-height: 28rem; }
+  @media (min-width: 900px) { .hero__inner { grid-template-columns: 1.1fr 0.9fr; } }
+</style>

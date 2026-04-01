@@ -1,0 +1,44 @@
+---
+interface PerfilData {
+  nombre: string;
+  foto?: string;
+  bio?: string;
+  credenciales?: string[];
+}
+
+interface Props {
+  perfil?: PerfilData;
+}
+
+const { perfil } = Astro.props;
+---
+
+{perfil && (
+  <section class="perfil">
+    <div class="wrap">
+      <div class="card">
+        {perfil.foto && <img src={perfil.foto} alt={perfil.nombre} loading="lazy" decoding="async" />}
+        <div>
+          <h2>{perfil.nombre}</h2>
+          {perfil.bio && <p>{perfil.bio}</p>}
+          {perfil.credenciales && perfil.credenciales.length > 0 && (
+            <ul>
+              {perfil.credenciales.map((credencial) => <li>{credencial}</li>)}
+            </ul>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .perfil { padding: 4rem 1.5rem; }
+  .wrap { max-width: 72rem; margin: 0 auto; }
+  .card { display: grid; gap: 1.5rem; align-items: center; background: white; border: 1px solid #d8e5e7; border-radius: 1.25rem; padding: 1.5rem; }
+  img { width: 100%; max-width: 22rem; border-radius: 1rem; object-fit: cover; }
+  h2 { margin: 0 0 0.75rem; color: #10353b; }
+  p, li { color: #4b666a; line-height: 1.6; }
+  ul { padding-left: 1.2rem; }
+  @media (min-width: 900px) { .card { grid-template-columns: 0.8fr 1.2fr; } }
+</style>
